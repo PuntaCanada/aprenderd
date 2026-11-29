@@ -1,0 +1,19 @@
+{
+  "slug": "aprenderd",
+  "name": "AprendeRD",
+  "headline": "Aprende hoy.\nCrece mañana.",
+  "subtitle": "Cursos · Formación · República Dominicana",
+  "bg": "#234b40",
+  "accent": "#b6e8c6",
+  "mark": "AR",
+  "public": "public",
+  "image": "social-card.png",
+  "pages": [
+    "index.html",
+    "es/index.html",
+    "de/index.html",
+    "en/index.html",
+    "fr/index.html",
+    "pt/index.html"
+  ]
+}
